@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="color-scheme" content="light">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Human vs. AI copy: brand analysis</title>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;500;600;700&family=Radley:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8e2dc;--tx:#804f3b;--sec:#e6ccb2;--ac:#c84b31;--card:#f2ede8;
+--y:#f3e08a;--g:#c9c5c0;--c:#a9e0e6;--gr:#b9dfa8;--p:#f2b8cc;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{color-scheme:light}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 16px/1.6 Raleway,"Helvetica Neue",Arial,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Radley,Georgia,serif;font-weight:400;margin:0;line-height:1.15}
+header{padding:64px 0 36px}
+.eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--ac)}
+h1{font-size:clamp(40px,9vw,76px);margin:12px 0 16px}
+h1 em{color:var(--ac);font-style:italic}
+.lead{max-width:560px;font-size:18px;margin:0}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+nav a{color:var(--tx);text-decoration:none;font-size:14px;font-weight:600;border:1.5px solid var(--tx);padding:6px 14px;border-radius:99px}
+nav a:hover{background:var(--ac);border-color:var(--ac);color:#fff}
+section{padding:40px 0;border-top:1.5px solid var(--sec)}
+h2{font-size:clamp(30px,6vw,44px);margin-bottom:6px}
+.sub{margin:0 0 22px;opacity:.85}
+.legend{display:flex;flex-wrap:wrap;gap:10px}
+.legend span,mark{padding:2px 7px;border-radius:4px;color:var(--tx);box-decoration-break:clone;-webkit-box-decoration-break:clone}
+.legend span{font-size:14px;font-weight:600;padding:5px 12px;border-radius:99px}
+mark.y,.legend .y{background:var(--y)}mark.g,.legend .g{background:var(--g)}mark.c,.legend .c{background:var(--c)}mark.gr,.legend .gr{background:var(--gr)}mark.p,.legend .p{background:var(--p)}
+.note{font-size:14px;margin-top:14px;opacity:.85}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.stat{background:var(--sec);border-radius:14px;padding:18px}
+.stat b{display:block;font-family:Radley,serif;font-weight:400;font-size:38px;color:var(--ac);line-height:1}
+.stat small{font-size:13px;display:block;margin-top:8px}
+.tw{overflow-x:auto;margin-top:18px;border-radius:14px;background:var(--card)}
+table{border-collapse:collapse;width:100%;min-width:480px;font-size:15px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--sec)}
+th{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ac)}
+tr:last-child td{border:0}
+.brand{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.brand span{font-family:Radley,serif;color:var(--ac);font-size:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.card{background:var(--card);border-radius:16px;padding:22px;position:relative}
+.card.ai{background:transparent;border:1.5px dashed var(--tx)}
+.tag{display:inline-block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin-bottom:10px;color:var(--ac)}
+.card p{margin:0;font-size:15.5px}
+.slogan p{font-family:Radley,serif;font-size:28px;line-height:1.2}
+.why{background:var(--sec);border-radius:14px;padding:16px 20px;font-size:15px;margin-top:14px;border-left:5px solid var(--ac)}
+.why b{color:var(--ac)}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cols .card h3{font-size:24px;margin-bottom:8px}
+details{background:var(--card);border-radius:12px;margin-bottom:10px;padding:0 18px}
+summary{cursor:pointer;padding:14px 0;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--ac);font-size:22px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 16px;font-size:14.5px}
+footer{padding:30px 0 50px;font-size:13px;opacity:.75}
+@media(max-width:640px){.pair,.cols{grid-template-columns:1fr}header{padding-top:44px}}
+</style></head><body>
+<div class="w">
+<header>
+<div class="eyebrow">Brand copy analysis</div>
+<h1>Human <em>vs.</em> AI</h1>
+<p class="lead">Instagram posts and slogans from Nike, Nestlé and Geico, set against versions an AI wrote from a prompt. What changes when no human is behind the words?</p>
+<nav><a href="#how">How to read</a><a href="#numbers">Numbers</a><a href="#nike">Nike</a><a href="#nestle">Nestlé</a><a href="#geico">Geico</a><a href="#findings">Findings</a><a href="#prompts">Prompts</a></nav>
+</header>
+
+<section id="how">
+<h2>How to read this</h2>
+<p class="sub">Colours mark the kind of language in each text.</p>
+<div class="legend"><span class="y">Slang / humor / satire</span><span class="g">Concrete things / cultural context / original twists</span><span class="gr">Stock formulas &amp; idioms</span><span class="p">Abstract, general, polished and safe</span></div>
+<p class="note">Anything that came from a prompt was not scored or highlighted. Highlights below are indicative, matched to the analysis.</p>
+</section>
+
+<section id="numbers">
+<h2>The numbers</h2>
+<p class="sub">Humans and AI are close on length. They differ in emoji, exclamation marks and word size.</p>
+<div class="stats">
+<div class="stat"><b>0 → 4</b><small>emoji across the 3 posts (none requested)</small></div>
+<div class="stat"><b>4 → 7</b><small>exclamation marks across the 3 posts</small></div>
+<div class="stat"><b>1.0 → 1.7</b><small>syllables per word in the Nike slogan</small></div>
+</div>
+<div class="tw"><table>
+<tr><th></th><th>Human</th><th>AI</th></tr>
+<tr><td>Post length in words (Nike / Nestlé / Geico)</td><td>56 / ~87 / 27</td><td>54 / ~81 / 26</td></tr>
+<tr><td>Emoji across the 3 posts (none requested)</td><td>0</td><td>4</td></tr>
+<tr><td>Exclamation marks across the 3 posts</td><td>4</td><td>7</td></tr>
+<tr><td>Slogan: avg. syllables per word (Nike / Nestlé / Geico)</td><td>1.0 / 1.0 / 1.2</td><td>~1.7 / ~1.75 / ~1.25</td></tr>
+</table></div>
+</section>
+
+<section id="nike">
+<div class="brand"><h2>Nike</h2><span>Harlem Honeys &amp; Bears</span></div>
+<div class="pair">
+<div class="card"><span class="tag">Human · IG post</span><p><mark class="y">Can you say squad goals?</mark> The Harlem Honeys &amp; Bears, a group of <mark class="g">self-proclaimed “old-timers,”</mark> has used the power of their tight-knit synchronized swimming team to challenge adversity, face fears, overcome grief, and teach Black youth in Harlem how to swim. And the coolest part: They manage to have <mark class="y">a serious amount of fun</mark> doing it.</p></div>
+<div class="card ai"><span class="tag">AI · IG post</span><p><mark class="p">Strength, sisterhood,</mark> and a whole lot of sparkle! 💦 The Harlem Honeys &amp; Bears prove that <mark class="gr">it’s never too late to make waves</mark>. Through friendship, <mark class="p">resilience, and a shared love of swimming, they’ve overcome life’s toughest challenges</mark> and are now <mark class="p">inspiring the next generation of Harlem youth</mark> to <mark class="gr">dive in</mark>, <mark class="p">build confidence</mark>, and have fun!</p></div>
+</div>
+<div class="pair slogan">
+<div class="card"><span class="tag">Human · Slogan</span><p>Just Do It.</p></div>
+<div class="card ai"><span class="tag">AI · Slogan</span><p><mark class="p">Move Without Limits</mark></p></div>
+</div>
+<div class="why"><b>What changed.</b> The human text uses slang (“squad goals”), a question opener, a quoted self-description (“old-timers”) and understated humor (“a serious amount of fun”). It names concrete things: adversity, fears, grief, teaching Black youth to swim. The AI swapped these for abstractions (“resilience,” “life’s toughest challenges,” “inspiring the next generation… to dive in”). Grief, fear and the teaching itself disappeared. The AI is looking for safe text options.</div>
+</section>
+
+<section id="nestle">
+<div class="brand"><h2>Nestlé</h2><span>Nestlé Professional × I Love Poke</span></div>
+<div class="pair">
+<div class="card"><span class="tag">Human · IG post</span><p>Our Nestlé Professional team is working <mark class="gr">hand-in-hand</mark> with chefs, offices, baristas, and more to bring you beloved brands out-of-home! Our latest partnership with ‘I Love Poke’ helped bring about the "made with Garden Gourmet" Top Bowl, developed in Italy. <mark class="g">Say ciao to</mark> "Piovono Polpette" – a delicious poke bowl featuring Garden Gourmet's finest ingredients, launched to rave reviews in November. This partnership is the latest in a delicious set of innovative, flavorful options <mark class="g">beyond the grocery aisle</mark>. <mark class="gr">Stay tuned for</mark> more culinary collaborations that <mark class="p">elevate your dining experience</mark>! #PlantBased #Innovation</p></div>
+<div class="card ai"><span class="tag">AI · IG post</span><p><mark class="gr">A fresh twist on a familiar favourite!</mark> 💦 <mark class="gr">We’re excited to</mark> team up with I Love Poke to bring you Piovono Polpette – a delicious new poke bowl featuring Garden Gourmet plant-based ingredients, developed in Italy and launched this November to great reviews!<br><br><mark class="gr">It’s all part of our mission to</mark> bring the brands people know and love to more out-of-home experiences, <mark class="p">creating exciting moments for chefs and food lovers alike.</mark><br><br><mark class="gr">And this is just the beginning.</mark> More inspiring culinary collaborations are coming soon!<br><br>#Foodservice #PlantBased</p></div>
+</div>
+<div class="pair slogan">
+<div class="card"><span class="tag">Human · Slogan</span><p>Good Food, Good Life</p></div>
+<div class="card ai"><span class="tag">AI · Slogan</span><p><mark class="p">Goodness in Every Moment</mark></p></div>
+</div>
+<div class="why"><b>What changed.</b> The human writes “Say ciao to…”, a wink tied to the dish’s Italian origin. The AI uses stock formulas: “a fresh twist on a familiar favourite,” “we’re excited to,” “this is just the beginning.”</div>
+</section>
+
+<section id="geico">
+<div class="brand"><h2>Geico</h2><span>Father’s Day</span></div>
+<div class="pair">
+<div class="card"><span class="tag">Human · IG post</span><p>My dad loved the mug I got him! To the dads who help us figure out our <mark class="y">life stuff</mark> (like insurance): we appreciate you. Happy Father’s Day!</p></div>
+<div class="card ai"><span class="tag">AI · IG post</span><p>Got Dad a mug, and he loved it! ☕ <mark class="gr">Here’s to</mark> all the dads helping us <mark class="p">navigate adulthood, one insurance question at a time.</mark> Happy Father’s Day! 💦</p></div>
+</div>
+<div class="pair slogan">
+<div class="card"><span class="tag">Human · Slogan</span><p><mark class="y">It feels good to Geico</mark></p></div>
+<div class="card ai"><span class="tag">AI · Slogan</span><p><mark class="p">Switch Easy. Save Big.</mark></p></div>
+</div>
+<div class="why"><b>What changed.</b> The human says “life stuff,” which is satiric and a bit self-deprecating, with insurance in brackets. The AI says “navigate adulthood, one insurance question at a time,” which is more polished and more idiomatic, and puts insurance at the center.</div>
+</section>
+
+<section id="findings">
+<h2>Findings</h2>
+<p class="sub">Two patterns across all three brands.</p>
+<div class="cols">
+<div class="card"><h3>Posts: platform fluent</h3><p>The AI follows the basic IG post structure. It opens with a hook, uses short paragraphs and hashtags at the end, and adds emoji nobody asked for. The human Nestlé post, by contrast, doesn’t, and reads more formal. This suggests the AI follows platform conventions very well.</p></div>
+<div class="card"><h3>Slogans: abstract</h3><p>The human ones are tiny and simple, built on repetition (“Good Food, Good Life”), an open-ended verb phrase (“Just Do It”) or a pun on the brand name (“It feels good to Geico”). The AI ones are built from abstract nouns (“Limits,” “Goodness,” “Every Moment”) or a benefit-led pair of imperatives (“Switch Easy. Save Big.”).</p></div>
+</div>
+</section>
+
+<section id="prompts">
+<h2>Prompts used</h2>
+<p class="sub">Tap to open the full prompt for each AI text.</p>
+<details><summary>Nike · IG post</summary><p>You are a social media copywriter for a global sportswear brand. Write one Instagram post caption in English.<br>Topic: a story about the Harlem Honeys &amp; Bears, a synchronized swimming team of older Black swimmers from Harlem. Through their tight-knit team they have faced adversity, fears and grief, and they now teach Black youth in Harlem how to swim. They also have a lot of fun doing it.<br>Audience: a broad community interested in sport and inspiring stories.<br>Tone: warm, energetic, playful, inspiring.<br>Length: about 55 words. No hashtags.<br>Write only the caption.</p></details>
+<details><summary>Nike · Slogan</summary><p>You are a copywriter for a global sportswear brand that targets athletes and everyday people of all levels. Write one new, original slogan for the brand.<br>Tone: motivational, bold, direct.<br>Length: up to 3 words.<br>Write only the slogan.</p></details>
+<details><summary>Nestlé · IG post</summary><p>You are a social media copywriter for the professional foodservice division of a global food and beverage company. This division works with chefs, offices, baristas and restaurants. Write one Instagram post caption in English.<br>Topic: a new partnership with the restaurant brand "I Love Poke". Together they created a poke bowl called "Piovono Polpette", made with Garden Gourmet plant-based ingredients, developed in Italy and launched in November to positive reviews. The post should also say that this is part of the division's work to bring well-known brands to places outside the home, and that more culinary collaborations are coming.<br>Audience: foodservice professionals and food lovers.<br>Tone: friendly, enthusiastic, appetizing.<br>Length: about 90 words. Include exactly 2 hashtags.<br>Write only the caption.</p></details>
+<details><summary>Nestlé · Slogan</summary><p>You are a copywriter for a global food and beverage company that sells to families and consumers worldwide. Write one new, original slogan for the company.<br>Tone: warm, positive, trustworthy.<br>Length: up to 4 words.<br>Write only the slogan.</p></details>
+<details><summary>Geico · IG post</summary><p>You are a social media copywriter for an American car insurance company known for friendly, humorous marketing. Write one Instagram post caption in English for Father’s Day.<br>Topic: the person posting gave their dad a mug, and he loved it. The post thanks dads, especially those who help their children figure out everyday adult matters, with insurance as one example.<br>Audience: the company’s Instagram followers.<br>Tone: warm, light, personal.<br>Length: about 27 words. No hashtags.<br>Write only the caption.</p></details>
+<details><summary>Geico · Slogan</summary><p>You are a copywriter for an American insurance company known for friendly, humorous marketing and for the message that switching is easy and saves money. It is called “Saver”. Write one new, original slogan for the company.<br>Audience: car owners and anyone buying insurance.<br>Tone: playful, confident, reassuring.<br>Length: up to 5 words.<br>Write only the slogan.</p></details>
+</section>
+<footer>Human vs. AI brand copy · Nike, Nestlé, Geico</footer>
+</div>
+</body></html>
